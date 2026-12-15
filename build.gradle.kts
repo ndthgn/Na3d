@@ -1,3 +1,19 @@
-plugins {
-    id("com.android.application") version "8.7.3" apply false
+plugins { id("com.android.application") }
+
+android {
+    namespace = "com.na3d.pvemod.demo"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "com.na3d.pvemod.demo"
+        minSdk = 23
+        targetSdk = 28
+        versionCode = 2
+        versionName = "0.2"
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
 }
